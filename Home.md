@@ -1,4 +1,15 @@
 # 開発者(コントリビューター)向けFAQ
+## Q. Docker 開発環境において `The stream or file "/var/www/html/storage/logs/laravel.log" could not be opened: failed to open stream: Permission denied` と表示される
+**A. Docker 開発環境が起動した状態で、以下のコマンドを実行してください。**
+
+($ 記号の入力は不要です)
+
+```bash
+$ yarn docker-bash
+$ chown www-data storage/ -R
+$ exit
+```
+
 ## Q. `app/` と `application/` ディレクトリの違いは？
 **A. `app/` は Laravel のコード、`application/` は CodeIgniter のコードです。**
 
