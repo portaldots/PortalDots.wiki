@@ -10,6 +10,17 @@ $ chown www-data storage/ -R
 $ exit
 ```
 
+## Q. Docker 開発環境において `Unable to write to the file at /var/www/html/.env.` と表示される
+**A. Docker 開発環境が起動した状態で、以下のコマンドを実行してください。**
+
+($ 記号の入力は不要です)
+
+```bash
+$ yarn docker-bash
+$ chown www-data .env -R
+$ exit
+```
+
 ## Q. `app/` と `application/` ディレクトリの違いは？
 **A. `app/` は Laravel のコード、`application/` は CodeIgniter のコードです。**
 
